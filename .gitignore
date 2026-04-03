@@ -1,0 +1,21 @@
+# Data and Models (Too large for GitHub)
+data/
+outputs/models/*.pkl
+*.csv
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# Streamlit/Antigravity
+.claude/
+.streamlit/
